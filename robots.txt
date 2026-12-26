@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gsquaremomentum-pune.example.com/sitemap.xml
